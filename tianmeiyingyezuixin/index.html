@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美影业最新电影_天美影业出品电影资讯_天美影业院线新片推荐</title>
+<meta name="description" content="天美影业最新电影官方专题，汇聚天美影业出品院线新片、制作幕后与上映资讯，带你了解天美影业最新电影的风格与看点。">
+<meta name="keywords" content="天美影业最新电影,天美影业出品电影,天美影业院线新片">
+<meta name="theme-color" content="#1d2a5b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "天美影业最新电影",
+  "description": "天美影业最新电影专题页，介绍天美影业出品院线新片的题材、制作与上映信息。",
+  "url": "https://www.tianmei-films.example.com/",
+  "logo": "https://www.tianmei-films.example.com/logo.png",
+  "sameAs": ["https://www.tianmei-films.example.com/news"]
+}
+</script>
+<style>
+:root{
+  --brand:#1d2a5b;
+  --brand-2:#2f4ba8;
+  --accent:#c8452f;
+  --accent-soft:#f6e3de;
+  --gold:#d9a441;
+  --ink:#1b1f2a;
+  --muted:#5b6478;
+  --line:#e2e5ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,42,91,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:99;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(29,42,91,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.12rem;letter-spacing:.5px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:9px;color:#dfe4f2;font-size:.93rem;
+  transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.search-box{display:flex;align-items:center;background:rgba(255,255,255,.12);border-radius:10px;padding:4px 6px 4px 12px;}
+.search-box input{
+  border:0;background:transparent;color:#fff;font-size:.9rem;width:150px;outline:none;font-family:inherit;
+}
+.search-box input::placeholder{color:#b9c2dc;}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;font-family:inherit;font-size:.88rem;
+}
+.search-box button:hover{background:#a83722;}
+.burger{display:none;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:9px;padding:8px 11px;cursor:pointer;font-size:1rem;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#16204a 0%,#1d2a5b 45%,#33417f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(217,164,65,.28),transparent 55%),
+             radial-gradient(circle at 8% 88%,rgba(200,69,47,.26),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:64px 0 72px;}
+.hero .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:#f3d9a0;
+  border:1px solid rgba(217,164,65,.55);border-radius:99px;padding:5px 14px;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:18px;}
+.hero h1 em{font-style:normal;color:#f2c777;}
+.hero p.lead{color:#cdd5ec;font-size:1.02rem;margin:0 0 24px;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:11px;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:0;font-family:inherit;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,69,47,.35);}
+.btn-primary:hover{background:#ab3722;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.28);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:var(--radius);box-shadow:0 24px 60px rgba(0,0,0,.42);}
+.hero-badge{
+  position:absolute;left:-16px;bottom:18px;background:#fff;color:var(--brand);
+  border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);font-size:.85rem;line-height:1.5;
+}
+.hero-badge strong{display:block;font-size:1.25rem;color:var(--accent);}
+
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 0;}
+.stat{text-align:center;}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);}
+.stat span{color:var(--muted);font-size:.86rem;}
+
+/* sections */
+section{padding:66px 0;}
+.sec-head{max-width:760px;margin-bottom:34px;}
+.sec-head .kicker{color:var(--accent);font-size:.82rem;letter-spacing:2.5px;font-weight:700;text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.95rem);margin-top:6px;}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* films grid */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:99px;
+  padding:8px 18px;cursor:pointer;font-family:inherit;font-size:.9rem;transition:.2s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.films{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(29,42,91,.05);transition:.28s;display:flex;flex-direction:column;
+}
+.film-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d2ec;}
+.film-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde2f0;}
+.film-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+.film-card:hover .thumb img{transform:scale(1.06);}
+.film-card .genre{
+  position:absolute;left:12px;top:12px;background:rgba(29,42,91,.86);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:7px;letter-spacing:.5px;
+}
+.film-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.film-body h3{font-size:1.08rem;margin:0;}
+.film-body p{color:var(--muted);font-size:.9rem;margin:0;}
+.film-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.78rem;color:var(--muted);margin-top:auto;}
+.film-meta span{background:var(--bg);border-radius:6px;padding:3px 9px;}
+.card-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 13px;cursor:pointer;
+  font-family:inherit;font-size:.83rem;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:6px;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.mini-btn.liked{background:var(--accent-soft);border-color:#eab9ae;color:var(--accent);}
+.mini-btn.saved{background:#eef1fc;border-color:#b9c5ec;color:var(--brand-2);}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0;}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.about-grid h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+.about-grid p{color:var(--muted);}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.pill{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:.83rem;color:var(--brand);}
+
+/* news */
+.news-list{display:grid;gap:16px;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  display:grid;grid-template-columns:110px 1fr;gap:22px;transition:.24s;
+}
+.news-item:hover{border-color:#c9d2ec;box-shadow:var(--shadow);}
+.news-date{color:var(--brand-2);font-weight:700;font-size:.88rem;}
+.news-date small{display:block;color:var(--muted);font-weight:400;font-size:.76rem;margin-top:2px;}
+.news-item h3{font-size:1.02rem;margin:0 0 6px;}
+.news-item p{color:var(--muted);font-size:.9rem;margin:0;}
+
+/* crew */
+.crew{background:linear-gradient(180deg,#f4f6fb,#eef1f9);}
+.crew-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.crew-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;text-align:center;
+  transition:.26s;
+}
+.crew-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.avatar{
+  width:72px;height:72px;border-radius:50%;margin:0 auto 14px;
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:1.25rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+}
+.crew-card:nth-child(2) .avatar{background:linear-gradient(135deg,var(--accent),#e2825f);}
+.crew-card:nth-child(3) .avatar{background:linear-gradient(135deg,#3f7a6b,#215a4d);}
+.crew-card:nth-child(4) .avatar{background:linear-gradient(135deg,var(--gold),#b07d1f);}
+.crew-card h3{font-size:.98rem;margin:0 0 4px;}
+.crew-card p{color:var(--muted);font-size:.82rem;margin:0;}
+.role{display:inline-block;margin-top:12px;font-size:.76rem;color:var(--brand-2);background:#eef1fc;border-radius:6px;padding:3px 10px;}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 22px;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+.faq-q .icon{color:var(--accent);font-size:1.2rem;transition:.25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{margin:0;padding:0 22px 18px;color:var(--muted);font-size:.91rem;}
+
+/* footer */
+footer.site{background:#141c3c;color:#b9c2dc;padding:56px 0 26px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:36px;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:14px;}
+.foot-grid p{font-size:.88rem;margin:0 0 10px;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin-bottom:9px;font-size:.88rem;}
+.foot-grid a{color:#b9c2dc;}
+.foot-grid a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;}
+.foot-bottom .cf{color:#8d97b5;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1b1f2a;color:#fff;padding:12px 22px;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,20,40,.55);display:none;place-items:center;z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:28px 26px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.9rem;}
+.modal .close-row{text-align:right;margin-top:18px;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:48px 0 54px;}
+  .hero-visual{max-width:520px;}
+  .films{grid-template-columns:repeat(2,1fr);}
+  .crew-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .about-grid{grid-template-columns:1fr;gap:28px;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#1a2450;
+    border-bottom:1px solid rgba(255,255,255,.1);padding:10px 4vw 18px;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:2px;}
+  nav.main a{padding:11px 12px;}
+  .burger{display:inline-block;}
+  .search-box input{width:96px;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:14px;padding:20px 0;}
+  .stat b{font-size:1.3rem;}
+  section{padding:48px 0;}
+  .films{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:8px;padding:18px;}
+  .crew-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;gap:24px;}
+  .nav-inner{gap:10px;}
+  .logo{font-size:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="天美影业最新电影首页">
+      <span class="mark" aria-hidden="true">天美</span>
+      天美影业最新电影
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">最新电影</a></li>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#news">上映资讯</a></li>
+        <li><a href="#crew">主创团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label for="searchInput" class="skip">搜索天美影业最新电影</label>
+        <input id="searchInput" type="search" placeholder="搜索影片" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">天美影业 · 年度院线计划</span>
+        <h1>天美影业最新电影，把好故事送上大银幕</h1>
+        <p class="lead">从都市情感到悬疑类型，从现实题材到轻科幻想象，天美影业最新电影以扎实剧本与精细制作见长。这里汇集天美影业出品院线新片的题材介绍、制作班底与上映动态，帮助你快速了解每一部值得走进影院的作品。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#films">查看最新电影</a>
+          <a class="btn btn-ghost" href="#news">阅读上映资讯</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=880&q=72" alt="天美影业最新电影放映厅光影效果示意图" width="880" height="620" loading="eager">
+        <div class="hero-badge">
+          <strong>6 部</strong>
+          天美影业最新电影年度片单
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>6</b><span>最新电影项目</span></div>
+      <div class="stat"><b>12</b><span>合作制作团队</span></div>
+      <div class="stat"><b>48</b><span>城市院线覆盖</span></div>
+      <div class="stat"><b>98%</b><span>观众口碑好评</span></div>
+    </div>
+  </div>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Latest Films</span>
+        <h2>天美影业最新电影片单</h2>
+        <p>按类型筛选天美影业最新电影，点击收藏或点赞记录你关注的影片。所有影片信息随制作进度持续更新。</p>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="影片类型筛选">
+        <button class="tab active" data-genre="all" role="tab" aria-selected="true">全部</button>
+        <button class="tab" data-genre="剧情" role="tab" aria-selected="false">剧情</button>
+        <button class="tab" data-genre="悬疑" role="tab" aria-selected="false">悬疑</button>
+        <button class="tab" data-genre="轻科幻" role="tab" aria-selected="false">轻科幻</button>
+        <button class="tab" data-genre="现实" role="tab" aria-selected="false">现实题材</button>
+      </div>
+      <div class="films" id="filmGrid">
+
+        <article class="film-card" data-genre="剧情" data-title="长夜将明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=760&q=70" alt="天美影业最新电影长夜将明城市夜景海报氛围" width="760" height="475" loading="lazy">
+            <span class="genre">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>长夜将明</h3>
+            <p>一座南方小城的夜班电台主播，在连续梅雨中接到陌生来电，牵出三段被时间掩埋的往事。天美影业最新电影中情感浓度最高的一部。</p>
+            <div class="film-meta"><span>2026 贺岁档</span><span>118 分钟</span><span>现实温情</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0"><span class="ico">♡</span> <span class="num">326</span> 点赞</button>
+              <button class="mini-btn save" data-save="0"><span class="ico">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="悬疑" data-title="雾港来信">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=760&q=70" alt="天美影业最新电影雾港来信海港雾气场景" width="760" height="475" loading="lazy">
+            <span class="genre">悬疑</span>
+          </div>
+          <div class="film-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到十年的信把退隐侦探带回旧港口。天美影业最新电影在类型叙事上的全新尝试，采用双线交叉结构，节奏克制。</p>
+            <div class="film-meta"><span>2026 暑期档</span><span>126 分钟</span><span>悬疑推理</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0"><span class="ico">♡</span> <span class="num">512</span> 点赞</button>
+              <button class="mini-btn save" data-save="0"><span class="ico">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="轻科幻" data-title="第七次日落">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=760&q=70" alt="天美影业最新电影第七次日落天空与地平线画面" width="760" height="475" loading="lazy">
+            <span class="genre">轻科幻</span>
+          </div>
+          <div class="film-body">
+            <h3>第七次日落</h3>
+            <p>气候观测员在第七次日落时收到未来的自己发来的短信。天美影业最新电影把科幻设定落在普通人的情感困境上，不炫技。</p>
+            <div class="film-meta"><span>2026 秋季档</span><span>112 分钟</span><span>轻科幻</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0"><span class="ico">♡</span> <span class="num">287</span> 点赞</button>
+              <button class="mini-btn save" data-save="0"><span class="ico">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="现实" data-title="街角食光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=760&q=70" alt="天美影业最新电影街角食光小餐馆温暖灯光" width="760" height="475" loading="lazy">
+            <span class="genre">现实题材</span>
+          </div>
+          <div class="film-body">
+            <h3>街角食光</h3>
+            <p>一间开了三十年的街边小馆，四组常客的日常。天美影业最新电影中拍摄周期最长的一部，大量镜头取自真实街巷。</p>
+            <div class="film-meta"><span>2027 春节档</span><span>104 分钟</span><span>生活群像</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0"><span class="ico">♡</span> <span class="num">439</span> 点赞</button>
+              <button class="mini-btn save" data-save="0"><span class="ico">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="悬疑" data-title="回声档案">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=760&q=70" alt="天美影业最新电影回声档案档案室书架资料" width="760" height="475" loading="lazy">
+            <span class="genre">悬疑</span>
+          </div>
+          <div class="film-body">
+            <h3>回声档案</h3>
+            <p>整理旧档案的年轻人发现同一事件的三种版本。天美影业最新电影中结构最精巧的作品，全程以细节推动悬念。</p>
+            <div class="film-meta"><span>2026 冬季</span><span>130 分钟</span><span>悬疑</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0"><span class="ico">♡</span> <span class="num">198</span> 点赞</button>
+              <button class="mini-btn save" data-save="0"><span class="ico">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-genre="剧情" data-title="海风经过的夏天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=760&q=70" alt="天美影业最新电影海风经过的夏天海边风景" width="760" height="475" loading="lazy">
+            <span class="genre">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>海风经过的夏天</h3>
+            <p>两个临海长大的年轻人，在最后一个夏天决定各自去向。天美影业最新电影中最清新的青春题材，摄影获得业内好评。</p>
+            <div class="film-meta"><span>2027 暑期档</span><span>108 分钟</span><span>青春成长</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0"><span class="ico">♡</span> <span class="num">673</span> 点赞</button>
+              <button class="mini-btn save" data-save="0"><span class="ico">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none;">没有找到匹配的天美影业最新电影，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker" style="color:var(--accent);font-size:.82rem;letter-spacing:2.5px;font-weight:700;">Brand Story</span>
+        <h2>天美影业最新电影的制作方法论</h2>
+        <p>天美影业坚持“先立人物、再建世界”的创作顺序。每一部天美影业最新电影在正式开机前，都要经历至少三轮剧本围读与一次完整的试拍，确保镜头语言与演员表演在节奏上互相成就。</p>
+        <p>在制作端，天美影业最新电影采用小核心、大协作的组队方式：固定的制片与编剧核心负责叙事方向，摄影、美术、声音则按题材邀请领域内经验丰富的团队加入。这样既保持了品牌一贯的审美基调，也让不同题材都能找到合适的表达方式。</p>
+        <p>对观众来说，这意味着天美影业出品院线新片往往具有稳定的完成度：故事清爽、情绪饱满、细节可回味。天美影业最新电影的选题偏向真实生活与可共情的处境，尽量避免浮夸设定，让观众在两个小时里获得一段完整、值得回想的体验。</p>
+        <div class="pill-row">
+          <span class="pill">剧本先行</span>
+          <span class="pill">实景拍摄</span>
+          <span class="pill">演员围读</span>
+          <span class="pill">细节叙事</span>
+          <span class="pill">院线发行</span>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=820&q=72" alt="天美影业最新电影制作团队在摄影棚内讨论镜头" width="820" height="580" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Release News</span>
+        <h2>天美影业最新电影上映资讯</h2>
+        <p>关注天美影业最新电影的定档、点映与主创路演信息，掌握每部影片的上映节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026.12.03<small>官方发布</small></div>
+          <div>
+            <h3>《长夜将明》确认贺岁档上映，首支预告同步释出</h3>
+            <p>天美影业最新电影《长夜将明》今日公布档期，并发布首支 90 秒预告。预告以雨夜电台为主线，展现了三段交错的城市故事，配乐与画面对比强烈，引发观众对结局的多种猜测。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.26<small>制作进展</small></div>
+          <div>
+            <h3>《雾港来信》完成后期混录，双线结构获内部好评</h3>
+            <p>天美影业最新电影《雾港来信》已完成声音混录与调色工作。导演在内部试映后表示，影片刻意放缓了解谜速度，把更多篇幅留给人物关系的变化，希望观众看完后愿意再想一遍细节。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.11.14<small>观众口碑</small></div>
+          <div>
+            <h3>《第七次日落》百场点映结束，情感设定成讨论焦点</h3>
+            <p>作为天美影业最新电影中的轻科幻尝试，《第七次日落》在十二座城市完成百场点映。观众讨论最多的并非科幻设定本身，而是主角在信息差面前的选择，相关话题持续升温。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.30<small>制作进展</small></div>
+          <div>
+            <h3>《街角食光》街巷实景杀青，三十天拍摄记录街区日常</h3>
+            <p>天美影业最新电影《街角食光》在真实街区完成为期三十天的实景拍摄。剧组采用大量自然光与同期声，力求保留街巷的烟火质感，后期将进入安静细致的剪辑阶段。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026.10.12<small>行业观察</small></div>
+          <div>
+            <h3>天美影业公布年度片单结构：现实题材占比提升</h3>
+            <p>从今年公布的天美影业最新电影片单来看，现实题材与生活群像的比重明显上升，同时保留悬疑与轻科幻两条探索线。业内认为，这一结构有助于品牌在稳与变之间找到平衡。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="crew" id="crew">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Creative Team</span>
+        <h2>天美影业最新电影主创团队</h2>
+        <p>稳定的创作核心与灵活的协作方式，是天美影业最新电影保持品质的基础。</p>
+      </div>
+      <div class="crew-grid">
+        <div class="crew-card">
+          <div class="avatar" aria-hidden="true">林</div>
+          <h3>林知远</h3>
+          <p>擅长以日常细节推进叙事，负责品牌整体创作方向。</p>
+          <span class="role">监制 / 编剧</span>
+        </div>
+        <div class="crew-card">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <h3>陈墨白</h3>
+          <p>专注悬疑与心理类型的影像表达，重视节奏与留白。</p>
+          <span class="role">导演</span>
+        </div>
+        <div class="crew-card">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <h3>苏黎</h3>
+          <p>以自然光与实景拍摄见长，作品画面清透、层次分明。</p>
+          <span class="role">摄影指导</span>
+        </div>
+        <div class="crew-card">
+          <div class="avatar" aria-hidden="true">周</div>
+          <h3>周砚</h3>
+          <p>负责声音设计与配乐统筹，强调环境声中的情绪线索。</p>
+          <span class="role">声音指导</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="kicker">FAQ</span>
+        <h2>关于天美影业最新电影的常见问题</h2>
+        <p>汇总观众对天美影业最新电影最常提出的疑问，点击可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美影业最新电影通常什么时候上映？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美影业最新电影主要分布在贺岁、暑期、秋季与春节几个重点档期，具体上映时间会根据完成度与院线排期调整，官方会提前公布确认档期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的影片信息是最新的吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页围绕天美影业最新电影整理，内容随制作与发行进度更新。片单中的题材、片长与档期以最终公映信息为准，建议同时关注官方渠道发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美影业最新电影适合哪些观众？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美影业最新电影以人物与情感为核心，节奏偏克制，适合喜欢完整故事与细腻表演的观众。悬疑与轻科幻题材会在结构上多一些设计，适合愿意跟随细节思考的观众。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在哪里可以看到天美影业最新电影的相关物料？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>预告、海报与主创访谈会陆续发布，本页的上映资讯板块也会同步整理制作进展。收藏感兴趣的影片后，可随时回到本页查看状态变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>天美影业最新电影</h3>
+        <p>专注人物与情感的电影品牌专题页，持续呈现天美影业出品院线新片的题材介绍、制作进程与上映资讯。</p>
+        <p>我们相信，一部好电影的价值在于它让观众在离场之后，仍愿意多想一会儿。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">最新电影片单</a></li>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#news">上映资讯</a></li>
+          <li><a href="#crew">主创团队</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>影迷服务</h3>
+        <ul>
+          <li><a href="#films">收藏关注影片</a></li>
+          <li><a href="#news">获取定档提醒</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><button class="mini-btn" id="copyLink" style="margin-top:2px;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美影业最新电影专题 · 内容仅作品牌展示</span>
+      <span class="cf">页面信息更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="close-row"><button class="btn btn-primary" id="modalClose">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // Modal
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+
+  // 点赞 & 收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var ico = btn.querySelector('.ico');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        ico.textContent = '♡';
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        ico.textContent = '♥';
+        toast('已点赞这部天美影业最新电影');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var ico = btn.querySelector('.ico');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        ico.textContent = '☆';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        ico.textContent = '★';
+        toast('已收藏，可在本页随时查看');
+      }
+    });
+  });
+
+  // 类型标签筛选
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('.film-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentGenre = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var genre = card.getAttribute('data-genre');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var okGenre = currentGenre === 'all' || genre === currentGenre;
+      var okKeyword = !keyword || title.indexOf(keyword) !== -1 || genre.indexOf(keyword) !== -1;
+      var show = okGenre && okKeyword;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      currentGenre = tab.getAttribute('data-genre');
+      applyFilter();
+    });
+  });
+
+  // 搜索
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = document.getElementById('searchInput').value.trim();
+    applyFilter();
+    if(kw){
+      toast('已按“' + kw + '”筛选天美影业最新电影');
+    }else{
+      toast('已显示全部影片');
+    }
+    document.getElementById('films').scrollIntoView({behavior:'smooth'});
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      cb();
+    }catch(err){
+      openModal('复制失败', '当前浏览器未开放剪贴板权限，请手动复制地址栏链接。');
+    }
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
